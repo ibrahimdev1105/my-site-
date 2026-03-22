@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="tg">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Omuzish.ai - Full Premium Template</title>
+
+    
+</head>
+<body>
+<style>
+     :root {
+            --accent: #10b981;
+            --text-white: #ffffff;
+            --text-gray: #cbd5e1;
+            --bg-dark: #0f172a;
+            --card-bg: #1e293b;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+        body { background-color: var(--bg-dark); color: var(--text-white); overflow-x: hidden; }
+
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 25px; }
+
+        /* АНИМАТСИЯҲО */
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(40px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .fade-in { opacity: 0; animation: fadeInUp 1s ease-out forwards; }
+
+        /* 1. HERO SECTION */
+        .hero-video {
+            position: relative; height: 100vh; width: 100%;
+            display: flex; align-items: center; justify-content: center; overflow: hidden;
+        }
+        #bg-video {
+            position: absolute; top: 50%; left: 50%; min-width: 100%; min-height: 100%;
+            z-index: -2; transform: translate(-50%, -50%); object-fit: cover;
+        }
+        .overlay {
+            position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(0, 0, 0, 0.7); z-index: -1;
+        }
+        .content { text-align: center; z-index: 1; padding: 0 20px; }
+        .content h1 { font-size: clamp(2.5rem, 8vw, 5rem); font-weight: 900; text-transform: uppercase; margin-bottom: 20px; }
+        .btn-neon {
+            padding: 18px 45px; font-weight: bold; color: var(--accent); border: 2px solid var(--accent);
+            text-decoration: none; border-radius: 50px; transition: 0.4s; display: inline-block;
+        }
+        .btn-neon:hover { background: var(--accent); color: #000; box-shadow: 0 0 30px var(--accent); transform: scale(1.05); }
+
+        /* 2. FEATURES */
+        .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; padding: 100px 0; }
+        .card { background: var(--card-bg); padding: 40px; border-radius: 24px; border: 1px solid rgba(255, 255, 255, 0.05); transition: 0.4s; }
+        .card:hover { transform: translateY(-15px); border-color: var(--accent); }
+        .card h3 { color: var(--accent); margin-bottom: 15px; }
+
+        /* 3. STATS SECTION */
+        .stats-section { padding: 80px 0; background: rgba(16, 185, 129, 0.03); text-align: center; }
+        .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 30px; }
+        .stat-item h2 { font-size: 3rem; color: var(--accent); margin-bottom: 10px; }
+        .stat-item p { color: var(--text-gray); text-transform: uppercase; letter-spacing: 1px; font-size: 0.8rem; }
+
+        /* 4. TESTIMONIALS */
+        .testimonials { padding: 100px 0; }
+        .section-title { text-align: center; margin-bottom: 60px; }
+        .section-title h2 { font-size: 2.5rem; margin-bottom: 10px; }
+        .testimonial-card {
+            background: var(--card-bg); padding: 40px; border-radius: 30px;
+            border-left: 5px solid var(--accent); max-width: 800px; margin: 0 auto;
+        }
+        .user-info { display: flex; align-items: center; gap: 15px; margin-top: 20px; }
+        .user-avatar { width: 50px; height: 50px; background: var(--accent); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; color: #000; }
+
+        /* 5. FOOTER */
+        .main-footer { background: #020617; padding: 80px 0 30px; border-top: 1px solid rgba(16, 185, 129, 0.3); }
+        .footer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 40px; }
+        .social-btn { width: 45px; height: 45px; background: rgba(16, 185, 129, 0.1); border: 1px solid var(--accent); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--accent); text-decoration: none; transition: 0.4s; }
+        .social-btn:hover { background: var(--accent); color: #000; transform: rotate(360deg); }
+</style>
+    <section class="hero-video">
+        <video autoplay muted loop playsinline id="bg-video">
+            <source src="https://assets.mixkit.co" type="video/mp4">
+        </video>
+        <div class="overlay"></div>
+        <div class="content fade-in">
+            <h1>ИНТЕЛЛЕКТИ <span style="color: var(--accent);">СУНЪӢ</span></h1>
+            <p>Технологияҳои навро бо мо биомӯзед ва лоиҳаҳои худро ба сатҳи ҷаҳонӣ бароред.</p>
+            <a href="#" class="btn-neon">Маълумоти бештар</a>
+        </div>
+    </section>
+
+    <div class="container">
+        <section class="features">
+            <div class="card fade-in" style="animation-delay: 0.2s;"><h3>🚀 Суръат</h3><p>Сайтҳои мо бо суръати барқ кор мекунанд.</p></div>
+            <div class="card fade-in" style="animation-delay: 0.4s;"><h3>💎 Сифат</h3><p>Дизайни Premium барои тиҷорати шумо.</p></div>
+            <div class="card fade-in" style="animation-delay: 0.6s;"><h3>🛡️ Амният</h3><p>Муҳофизати комили маълумотҳо.</p></div>
+        </section>
+    </div>
+
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item"><h2>1500+</h2><p>Донишҷӯён</p></div>
+                <div class="stat-item"><h2>50+</h2><p>Курсҳо</p></div>
+                <div class="stat-item"><h2>98%</h2><p>Натиҷа</p></div>
+                <div class="stat-item"><h2>24/7</h2><p>Дастгирӣ</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-title"><h2>Фикри мизоҷон</h2></div>
+            <div class="testimonial-card fade-in">
+                <p>"Ин беҳтарин шаблонест, ки ман то ҳол истифода бурдаам. Дизайнаш хеле муосир ва коди он хеле тоза аст."</p>
+                <div class="user-info">
+                    <div class="user-avatar">HI</div>
+                    <div><h4 style="color: #fff;">HAYDAROV IBROHIM</h4><small style="color: var(--accent);">Frontend Developer</small></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <h2 style="color: var(--accent); margin-bottom: 20px;">Omuzish.ai</h2>
+                    <p style="color: #fff;">Ояндаи рақамиро бо мо созед.</p>
+                    <div class="social-icons" style="display: flex; gap: 15px; margin-top: 20px;">
+                        <a href="#" class="social-btn">TG</a><a href="#" class="social-btn">IG</a>
+                    </div>
+                </div>
+                <div style="color: #fff;">
+                    <h3 style="margin-bottom: 20px;">Тамос</h3>
+                    <p>📍 Душанбе, к. Рӯдакӣ 10</p>
+                    <p>📞 +992 900 00 00 00</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
